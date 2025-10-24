@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PEPPO - Iniciar Sesión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="fondo_degradado">
+    <div class="contenedor">
+        <a href="index.html" class="boton-atras" aria-label="Volver a la página principal">
+            <span>Home page</span>
+        </a>
+        <div class="logo">
+                
+                <h1>PEPPO</h1>
+            </div>
+        <div class="tarjeta-login">
+           
+
+            <div class="texto-bienvenida">
+                <h2>Welcome Back!</h2>
+                <p>We missed you! Please enter your details.</p>
+            </div>
+            <form class="formulario-login" action="#" method="post">
+                <div class="grupo-formulario">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your Email" required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="password">Password</label>
+                    <div class="input-contraseña">
+                        <input type="password" id="password" name="password" placeholder="Enter Password" required>
+            
+                    </div>
+                </div>
+
+                <div class="opciones-formulario">
+                    <label class="recordarme">
+                        <input type="checkbox" name="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="olvide-contraseña">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="boton-iniciar">Sign in</button>
+
+                <button type="button" class="boton-google">
+                    <img src="google.png" alt="Google Icon">
+                    <span>Sign in with Google</span>
+                </button>
+            </form>
+
+            <div class="enlace-registro">
+                <span>Don't have an account?</span>
+                <a href="#">Sign up</a>
+            </div>
+        </div>
+    </div>
+</div>
+    
+</body>
+</html>
